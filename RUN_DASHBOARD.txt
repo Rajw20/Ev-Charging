@@ -1,0 +1,26 @@
+EVCharge Intelligence - Modern Streamlit Frontend
+
+Windows / PyCharm:
+1. Open the EvCharging folder in PyCharm.
+2. Open Terminal in the project root (the folder containing src and outputs).
+3. Create/activate your virtual environment if needed:
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
+4. Install packages:
+   pip install -r requirements.txt
+5. Start the dashboard:
+   streamlit run src/streamlit_app.py
+
+The dashboard reads:
+- outputs/cleaned_ev_charging_data.csv
+- outputs/feature_engineering/feature_engineered_data.csv
+- outputs/model_results/model_comparison.csv
+- models/best_energy_model.pkl
+- models/best_cost_model.pkl
+
+If the cleaned data or model files are missing, run your existing pipeline first:
+   python src/data_cleaning.py
+   python src/feature_engineering.py
+   python src/model_training.py
+
+The dashboard is designed around the columns in the supplied project archive.

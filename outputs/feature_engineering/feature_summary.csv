@@ -1,0 +1,29 @@
+Feature,Data_Type,Missing_Values,Unique_Values
+session_id,int64,0,1200
+date,datetime64[us],0,324
+start_hour,int64,0,24
+duration_min,int64,0,274
+energy_kwh,float64,0,1019
+cost_rs,float64,0,1118
+data_type,str,0,1
+day_of_week,str,0,7
+day_number,int32,0,7
+month,int32,0,11
+day_of_month,int32,0,31
+is_weekend,int64,0,2
+hour_category,str,0,4
+is_peak_hour,int64,0,2
+energy_per_minute,float64,0,1185
+energy_per_hour,float64,0,1185
+cost_per_kwh,float64,0,9
+cost_per_minute,float64,0,1186
+city_encoded,int8,0,5
+charger_type_encoded,int8,0,3
+city_Bengaluru,int64,0,2
+city_Delhi,int64,0,2
+city_Hyderabad,int64,0,2
+city_Mumbai,int64,0,2
+city_Pune,int64,0,2
+charger_AC 7.4 kW,int64,0,2
+charger_DC 30 kW,int64,0,2
+charger_DC 60 kW,int64,0,2
